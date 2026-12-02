@@ -1,0 +1,20 @@
+Zadanie 7.1:
+16.08.2023
+6399
+Zadanie 7.2:
+29
+Zadanie 7.3:
+styczeń	91769
+luty	86776
+marzec	99704
+kwiecień	78678
+maj	98806
+czerwiec	86931
+lipiec	88897
+sierpień	105548
+wrzesień	89532
+październik	83961
+listopad	96910
+grudzień	80636
+Zadanie 7.4:
+25.08.2023	11224
