@@ -8,9 +8,9 @@ Nazwa każdego folderu z egzaminem śledzi jeden wzór: **Rok-Miesiąc** egzamin
 
 ## 📋 Spis matur
 
-| Sesja egzaminu | Link do arkusza | Teoria | Python | Excel | Baza danych |
+| Sesja egzaminu | Link do arkusza | Teoria | Python | Excel | Access |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| 2026 Czerwiec | [2026-czerwiec](./2026-czerwiec) | ✅ | ✅ | ❌ | ❌ |
+| 2026 Czerwiec | [2026-czerwiec](./2026-czerwiec) | ✅ | ✅ | ✅ | ✅ |
 | 2026 Maj | [2026-maj](./2026-maj) | ❌ | ❌ | ❌ | ❌ |
 | 2025 Czerwiec | [2025-czerwiec](./2025-czerwiec) | ❌ | ❌ | ❌ | ❌ |
 | 2025 Maj | [2025-maj](./2025-maj) | ✅ | ✅ | ✅ | ✅ |

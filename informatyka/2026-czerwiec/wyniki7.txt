@@ -18,3 +18,5 @@ listopad	96910
 grudzień	80636
 Zadanie 7.4:
 25.08.2023	11224
+Zadanie 7.5:
+3126

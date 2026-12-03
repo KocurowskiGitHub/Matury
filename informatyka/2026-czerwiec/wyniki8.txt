@@ -1,0 +1,28 @@
+Zadanie 8.1:
+Dla Kobiet: 3,57
+Dla Mężczyzn: 3,73
+Zadanie 8.2:
+N10
+N22
+Zadanie 8.3:
+Miesiac		Ocena	Liczba_wystąpień:
+Styczeń		1	74
+Luty		4	21
+Marzec		3	42
+Kwiecień	1	46
+Maj		6	22
+Czerwiec	6	8
+Wrzesień	1	44
+Październik	1	66
+Listopad	1	107
+Grudzień	6	109
+Zadanie 8.4:
+select Nazwa_Kategorii, count(Id_Oceny) 
+from Oceny inner join Kategorie on Kategorie.Id_Kategorii = Oceny.Id_Kategorii
+group by Nazwa_Kategorii
+Zadanie 8.5:
+select TOP 1 Id_Ucznia
+from Oceny inner join Kategorie on Oceny.Id_Kategorii = Kategorie.Id_Kategorii 
+where Nazwa_Kategorii = "sprawdzian" and Ocena = 6
+group by Id_Ucznia
+order by COUNT(Id_Oceny) DESC
