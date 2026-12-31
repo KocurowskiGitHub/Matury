@@ -1,7 +1,7 @@
 ## 📋 Legenda
 
 | Arkusz | Python | Excel | Access |
-| :--- | :--- | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 | [2016-maj](informatyka-2016-maj-matura-rozszerzona.pdf) | [main.py](main.py) | [main.py](main.py) | [Biblioteka](biblioteka.accdb) |
 
 # ⚠️ Krótka informacja do zadania od autora
