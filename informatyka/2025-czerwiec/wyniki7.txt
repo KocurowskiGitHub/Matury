@@ -1,0 +1,28 @@
+Zadanie 7.1:
+Marta	Jasczyk	4846
+Zadanie 7.2:
+K052	Anna	Wiatr
+K151	Anna	Mason
+K358	Anna	Dymek
+K275	Barbara	Wroblewska
+K045	Grzegorz	Sikora
+K227	Hanna	Mazur
+K164	Krzysztof	Szostak
+K224	Krzysztof	Orlik
+K221	Marcin	Ozga
+K374	Marek	Sitko
+K277	Mateusz	Szymczyk
+K137	Natalia	Chwiszczuk
+K282	Natalia	Kejza
+Zadanie 7.3:
+1848,6
+Zadanie 7.4:
+F02	Natalia
+F03	Krzysztof
+F04	Grzegorz
+F07	Kamila
+F08	Aneta
+F10	Bartosz
+F18	Kalina
+Zadanie 7.5:
+select distinct w.id_klienta from (wizyty w inner join fryzjerzy f on f.id_fryzjera = w.id_fryzjera) inner join salony s on s.id_salonu = f.id_salonu where s.nazwa_salonu = "Magnolia"
