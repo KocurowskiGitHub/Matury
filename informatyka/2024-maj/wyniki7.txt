@@ -1,0 +1,24 @@
+Zadanie 7.1:
+164-61-25-530	12185
+159-34-45-151	12047
+091-99-74-175	11769
+Zadanie 7.2:
+2 422 669,4
+Reneta
+Zadanie 7.3:
+Miesiąc			Ilość kg sprzedanych
+Styczeń-Gala		14017
+Luty-Gala		14969
+Marzec-Jonagored	15079
+Kwiecień-Gala		17382
+Maj-Gala		17382
+Czerwiec-Reneta		18661
+Lipiec-Melba		21216
+Sierpień-Reneta		19054
+Wrzesień-Reneta		20881
+Październik-Reneta	17065
+Listopad-Reneta		19755
+Grudzień-Jonagored	13425
+Zadanie 7.4:
+180
+3089,10 zł
